@@ -1,0 +1,12 @@
+
+apiVersion: tekton.dev/v1
+kind: PipelineRun
+metadata:
+  name: tax-calculator-run
+spec:
+  pipelineRef:
+    name: tax-calculator-pipeline
+  workspaces:
+    - name: source
+      emptyDir: {}
+      
